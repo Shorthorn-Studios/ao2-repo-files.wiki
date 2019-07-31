@@ -10,8 +10,8 @@ Below is a list of error codes
 
 `04 - Attempted to recieve an corrupt or invalid package`
 
-`05 - Invalid ID Specified`
-
 `05 - No Permission`
+
+`06 - Invalid ID Specified`
 
 `FF - Unknown Error, please report to developers what you did in detail`
