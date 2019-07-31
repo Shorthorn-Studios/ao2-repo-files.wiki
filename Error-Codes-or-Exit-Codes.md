@@ -1,4 +1,5 @@
 Below is a list of error codes
+
 `00 - No Error`
 
 `01 - Missing Core Folder`
@@ -8,6 +9,8 @@ Below is a list of error codes
 `03 - Missing or Corrupt Internal Resource`
 
 `04 - Attempted to recieve an corrupt or invalid package`
+
+`05 - Invalid ID Specified`
 
 `05 - No Permission`
 
